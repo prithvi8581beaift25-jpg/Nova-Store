@@ -1,14 +1,11 @@
 import Navbar from "./components/Navbar";
+import Hero from "./components/Hero";
 
 function App() {
   return (
     <div>
       <Navbar />
-
-      <main>
-        <h1>Technology, beautifully designed.</h1>
-        <p>Welcome to NOVA.</p>
-      </main>
+      <Hero />
     </div>
   );
 }
